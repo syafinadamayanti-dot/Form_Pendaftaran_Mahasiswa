@@ -1,0 +1,389 @@
+/* Reset & Body - biar tampilan konsisten di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f3ff;
+    min-height: 100vh;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Container - kotak putih buat wadah form */
+.container {
+    width: 620px;
+    max-width: 100%;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 35px 40px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+}
+
+/* Judul halaman */
+h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #4a1a6b;
+    margin-bottom: 28px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid #e8dff5;
+}
+
+/* Label - tulisan NIM, Nama, dll */
+label {
+    font-weight: 600;
+    color: #4a4a6a;
+    display: block;
+    margin-top: 16px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+/* Input, select, textarea */
+input[type=text],
+input[type=email],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 14px;
+    background: #faf8ff;
+    border: 1.5px solid #e2daf0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    color: #2d2d4a;
+}
+
+/* Efek pas input diklik */
+input[type=text]:focus,
+input[type=email]:focus,
+select:focus,
+textarea:focus {
+    border-color: #a78bfa;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.12);
+    outline: none;
+}
+
+/* Biar icon panah di select keliatan */
+select {
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%239488b0' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 14px center;
+    padding-right: 40px;
+    cursor: pointer;
+}
+
+/* Biar textarea bisa diubah tingginya */
+textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Radio button - jenis kelamin */
+.radio-group {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    padding: 8px 0;
+    margin-bottom: 5px;
+}
+
+input[type="radio"] {
+    width: auto;
+    margin: 0 6px 0 0;
+    accent-color: #a78bfa;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.radio-label {
+    display: inline !important;
+    font-weight: 500 !important;
+    color: #4a4a6a !important;
+    cursor: pointer;
+    font-size: 14px !important;
+    margin: 0 !important;
+    letter-spacing: 0 !important;
+}
+
+/* Tombol upload file */
+input[type=file] {
+    padding: 8px 0;
+    color: #5a5a7a;
+    font-size: 13px;
+    background: transparent;
+    border: none;
+}
+
+input[type=file]::file-selector-button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #ede9fe;
+    color: #6d28d9;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-right: 12px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+input[type=file]::file-selector-button:hover {
+    background: #ddd6fe;
+}
+
+/* Semua tombol */
+button {
+    padding: 11px 26px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    transition: all 0.2s ease;
+}
+
+/* Tombol daftar */
+button[type=submit] {
+    background: #a78bfa;
+    color: white;
+    margin-right: 10px;
+}
+
+button[type=submit]:hover {
+    background: #8b5cf6;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(167, 139, 250, 0.25);
+}
+
+/* Tombol reset */
+button[type=reset] {
+    background: #f0edf5;
+    color: #5a5a7a;
+}
+
+button[type=reset]:hover {
+    background: #e5dfed;
+    transform: translateY(-1px);
+}
+
+/* Tombol edit data */
+#editData {
+    background: #a78bfa;
+    color: white;
+    padding: 12px 35px;
+    border-radius: 25px;
+}
+
+#editData:hover {
+    background: #8b5cf6;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(167, 139, 250, 0.3);
+}
+
+/* Container buat upload foto + preview */
+.foto-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    margin-top: 12px;
+    padding: 15px 18px;
+    background: #faf8ff;
+    border-radius: 10px;
+    border: 1.5px dashed #e2daf0;
+}
+
+.upload-area {
+    flex: 1;
+}
+
+.preview-area {
+    flex: 0 0 auto;
+}
+
+/* Gambar preview foto */
+#preview,
+#fotoCard {
+    width: 130px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #e2daf0;
+    transition: all 0.2s ease;
+    background: #f5f0fa;
+}
+
+#preview:hover {
+    border-color: #a78bfa;
+}
+
+/* Pesan error */
+small {
+    color: #dc8686;
+    display: none;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 4px;
+    padding: 3px 0;
+}
+
+/* Card data - muncul pas pendaftaran berhasil */
+#cardData {
+    display: none;
+    text-align: center;
+    background: #faf7ff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    margin-top: 25px;
+    border: 1.5px solid #ede5f8;
+}
+
+#cardData h2 {
+    color: #6d28d9;
+    font-size: 20px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #e8dff5;
+}
+
+/* Tabel di dalam card */
+#tabelData {
+    margin: 12px auto;
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 1px 8px rgba(0, 0, 0, 0.04);
+}
+
+#tabelData tr {
+    border-bottom: 1px solid #f0ebf5;
+    transition: all 0.2s ease;
+}
+
+#tabelData tr:last-child {
+    border-bottom: none;
+}
+
+#tabelData tr:hover {
+    background: #faf7ff;
+}
+
+#tabelData td {
+    padding: 10px 14px;
+    text-align: left;
+    font-size: 14px;
+    color: #2d2d4a;
+}
+
+/* Kolom kiri (NIM, Nama, dll) */
+#tabelData td:first-child {
+    width: 130px;
+    font-weight: 600;
+    color: #6d28d9;
+    background: #faf7ff;
+}
+
+/* Kolom tengah (titik dua) */
+#tabelData td:nth-child(2) {
+    width: 20px;
+    text-align: center;
+    color: #b8a8c8;
+    background: #faf7ff;
+}
+
+/* Kolom kanan (isi data) */
+#tabelData td:last-child {
+    font-weight: 500;
+}
+
+/* Foto di dalam card */
+#fotoCard {
+    border-color: #a78bfa;
+    border-width: 3px;
+    margin: 10px auto;
+}
+
+/* Tampilan di HP */
+@media (max-width: 650px) {
+    .container {
+        padding: 20px 16px;
+    }
+
+    .foto-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .upload-area {
+        width: 100%;
+    }
+
+    button[type=submit] {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    button[type=reset] {
+        width: 100%;
+    }
+
+    .radio-group {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    
+    #preview, #fotoCard {
+        width: 110px;
+        height: 140px;
+    }
+
+    #tabelData td:first-child {
+        width: 100px;
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+
+    #tabelData td:last-child {
+        font-size: 12px;
+        padding: 8px 10px;
+    }
+}
+
+/* Animasi geter buat input yang salah */
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+    20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+.shake {
+    animation: shake 0.5s ease;
+}
+
+/* Tampilan input pas error */
+.input-error {
+    border-color: #dc8686 !important;
+    background: #fdf5f5 !important;
+}
+
+.input-error:focus {
+    border-color: #dc8686 !important;
+    box-shadow: 0 0 0 3px rgba(220, 134, 134, 0.12) !important;
+}
+

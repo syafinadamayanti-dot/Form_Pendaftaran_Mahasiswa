@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Pendaftaran Mahasiswa</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h2>Form Pendaftaran Mahasiswa</h2>
+
+        <form id="formDaftar">
+
+            <label>NIM</label>
+            <input type="text" id="nim" placeholder="Masukkan NIM">
+            <small id="errorNim"></small>
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan Nama Lengkap">
+            <small id="errorNama"></small>
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="Masukkan Email">
+            <small id="errorEmail"></small>
+
+            <label>Nomor HP</label>
+            <input type="text" id="hp" placeholder="Masukkan Nomor HP">
+            <small id="errorHp"></small>
+
+            <label>Jenis Kelamin</label>
+            <input type="radio" id="laki" name="jk" value="Laki-laki">
+            <label class="radio-label" for="laki">Laki-laki</label>
+
+            <input type="radio" id="perempuan" name="jk" value="Perempuan">
+            <label class="radio-label" for="perempuan">Perempuan</label>
+            <br>
+            <small id="errorJk"></small>
+    
+            <label>Program Studi</label>
+            <select id="prodi">
+                <option value="">Pilih Program Studi</option>
+                <option value="Manajemen Informatika">Manajemen Informatika</option>
+                <option value="Teknik Komputer">Teknik Komputer</option>
+                <option value="Akuntansi">Akuntansi</option>
+            </select>
+            <br>
+            <small id="errorProdi"></small>
+            
+            <label>Alamat</label>
+            <textarea id="alamat" rows="4" cols="40" placeholder="Masukkan Alamat Lengkap"></textarea>
+            <br>
+            <small id="errorAlamat"></small>
+            
+            <div class="foto-container">
+                <div class="upload-area">
+                    <label>Pas Foto (JPG/JPEG/PNG Maks. 2MB)</label><br>
+                    <input type="file" id="foto" accept=".jpg,.jpeg,.png">
+                    <br>
+                    <small id="errorFoto"></small>
+                </div>
+
+                <div class="preview-area">
+                    <img id="preview" src="upload/avatar.png">
+                </div>
+            </div>
+            <br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+
+        <div id="cardData" style="display:none;">
+
+            <h2>Data Pendaftaran Mahasiswa</h2>
+
+            <table id="tabelData">
+                <tr>
+                    <td>NIM</td>
+                    <td>:</td>
+                    <td id="dataNim"></td>
+                </tr>
+                <tr>
+                    <td>Nama</td>
+                    <td>:</td>
+                    <td id="dataNama"></td>
+                </tr>
+                <tr>
+                    <td>Email</td>
+                    <td>:</td>
+                    <td id="dataEmail"></td>
+                </tr>
+                <tr>
+                    <td>Nomor HP</td>
+                    <td>:</td>
+                    <td id="dataHp"></td>
+                </tr>
+                <tr>
+                    <td>Jenis Kelamin</td>
+                    <td>:</td>
+                    <td id="dataJk"></td>
+                </tr>
+                <tr>
+                    <td>Program Studi</td>
+                    <td>:</td>
+                    <td id="dataProdi"></td>
+                </tr>
+                <tr>
+                    <td>Alamat</td>
+                    <td>:</td>
+                    <td id="dataAlamat"></td>
+                </tr>
+            </table>
+
+            <img id="fotoCard" width="120">
+
+            <br><br>
+
+            <button type="button" id="editData">Edit Data</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
